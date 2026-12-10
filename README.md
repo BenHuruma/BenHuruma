@@ -1,8 +1,8 @@
 # Benjamin Huruma
 
-**IngÃ©nieur logiciel & dÃ©veloppeur web â€” Goma, RÃ©publique dÃ©mocratique du Congo**
+**Ing&eacute;nieur logiciel &amp; d&eacute;veloppeur web &mdash; Goma, R&eacute;publique d&eacute;mocratique du Congo**
 
-Je dÃ©veloppe des applications web fiables avec React, TypeScript, PostgreSQL et Supabase. Mes domaines dâ€™intÃ©rÃªt incluent la blockchain, la cybersÃ©curitÃ© et les systÃ¨mes distribuÃ©s.
+Je d&eacute;veloppe des applications web fiables avec React, TypeScript, PostgreSQL et Supabase. Mes domaines d&rsquo;int&eacute;r&ecirc;t incluent la blockchain, la cybers&eacute;curit&eacute; et les syst&egrave;mes distribu&eacute;s.
 
 ## Profil
 
@@ -12,9 +12,9 @@ Je dÃ©veloppe des applications web fiables avec React, TypeScript, PostgreSQL 
 
 ## Projets
 
-- [Portfolio professionnel](https://github.com/BenHuruma/hmb-portfolio) â€” React, TypeScript, Vite, Supabase et GitHub Pages
-- [Landing page template](https://github.com/BenHuruma/landing-page-template) â€” HTML, CSS et JavaScript
+- [Portfolio professionnel](https://github.com/BenHuruma/hmb-portfolio) &mdash; React, TypeScript, Vite, Supabase et GitHub Pages
+- [Landing page template](https://github.com/BenHuruma/landing-page-template) &mdash; HTML, CSS et JavaScript
 
 ## Technologies
 
-React â€¢ TypeScript â€¢ JavaScript â€¢ Python â€¢ C# â€¢ PostgreSQL â€¢ Supabase â€¢ Git â€¢ Linux
+React &bull; TypeScript &bull; JavaScript &bull; Python &bull; C# &bull; PostgreSQL &bull; Supabase &bull; Git &bull; Linux
