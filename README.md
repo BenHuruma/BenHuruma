@@ -1,6 +1,6 @@
 # Benjamin Huruma
 
-**IngÃ©nieur logiciel & dÃ©veloppeur web - Goma, RÃ©publique dÃ©mocratique du Congo**
+**IngÃ©nieur logiciel & dÃ©veloppeur web â€” Goma, RÃ©publique dÃ©mocratique du Congo**
 
 Je dÃ©veloppe des applications web fiables avec React, TypeScript, PostgreSQL et Supabase. Mes domaines d'intÃ©rÃªt incluent la blockchain, la cybersÃ©curitÃ© et les systÃ¨mes distribuÃ©s.
 
@@ -12,8 +12,8 @@ Je dÃ©veloppe des applications web fiables avec React, TypeScript, PostgreSQL 
 
 ## Projets
 
-- [Portfolio professionnel](https://github.com/BenHuruma/hmb-portfolio) - React, TypeScript, Vite, Supabase et GitHub Pages
-- [Landing page template](https://github.com/BenHuruma/landing-page-template) - HTML, CSS et JavaScript
+- [Portfolio professionnel](https://github.com/BenHuruma/hmb-portfolio) â€” React, TypeScript, Vite, Supabase et GitHub Pages
+- [Landing page template](https://github.com/BenHuruma/landing-page-template) â€” HTML, CSS et JavaScript
 
 ## Technologies
 
