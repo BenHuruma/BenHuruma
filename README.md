@@ -2,7 +2,7 @@
 
 **IngÃ©nieur logiciel & dÃ©veloppeur web â€” Goma, RÃ©publique dÃ©mocratique du Congo**
 
-Je dÃ©veloppe des applications web fiables avec React, TypeScript, PostgreSQL et Supabase. Mes domaines d'intÃ©rÃªt incluent la blockchain, la cybersÃ©curitÃ© et les systÃ¨mes distribuÃ©s.
+Je dÃ©veloppe des applications web fiables avec React, TypeScript, PostgreSQL et Supabase. Mes domaines dâ€™intÃ©rÃªt incluent la blockchain, la cybersÃ©curitÃ© et les systÃ¨mes distribuÃ©s.
 
 ## Profil
 
