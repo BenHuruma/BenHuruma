@@ -12,8 +12,17 @@ Je d&eacute;veloppe des applications web fiables avec React, TypeScript, Postgre
 
 ## Projets
 
-- [Portfolio professionnel](https://github.com/BenHuruma/hmb-portfolio) &mdash; React, TypeScript, Vite, Supabase et GitHub Pages
-- [Landing page template](https://github.com/BenHuruma/landing-page-template) &mdash; HTML, CSS et JavaScript
+- Portfolio professionnel &mdash; site personnel bilingue avec projets, formation et contributions.
+- Landing page template &mdash; mod&egrave;le frontend responsive en HTML et CSS.
+- Merlin &mdash; assistant personnel local; missions planifi&eacute;es, m&eacute;moire transparente et actions soumises &agrave; validation explicite.
+- UHURU &mdash; syst&egrave;me de r&egrave;glements num&eacute;riques pour simplifier la vie urbaine &agrave; Goma.
+- Elikya &mdash; contribution au projet.
+
+## Contributions
+
+- Safrochain &mdash; validateur B-Nodes.
+- Cardano Catalyst &mdash; r&eacute;viseur communautaire de propositions.
+- Midnight Network &mdash; contribution &agrave; l&rsquo;&eacute;cosyst&egrave;me.
 
 ## Technologies
 
