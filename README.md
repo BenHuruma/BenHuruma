@@ -6,9 +6,9 @@ Je d&eacute;veloppe des applications web fiables avec React, TypeScript, Postgre
 
 ## Profil
 
-- Portfolio: https://benhuruma.github.io/hmb-portfolio/
-- LinkedIn: https://www.linkedin.com/in/benjamin-huruma-6a893539b
-- X: https://x.com/Ben_Huruma
+- [Portfolio](https://benhuruma.github.io/hmb-portfolio/)
+- [LinkedIn](https://www.linkedin.com/in/benjamin-huruma-6a893539b)
+- [My X account](https://x.com/Ben_Huruma)
 
 ## Projets
 
